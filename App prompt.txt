@@ -1,0 +1,7 @@
+I have Two excel. One called source file. 2nd called destination file. I want to copy partial data from source file to destination file. 
+Please locate 2 file selection on GUI to allow user assign right file. So user could assign the source file and destination file. 
+Please add action button below. So the user could execute different action. The first action I want to do is film data update. 
+Find THK sheet in source file. You will see run ID which called NO in sheet THK. This example showed 492,493,494 and 495. 
+I want to copy the related data to destination file. In this case , I want to copy E7 to E55 to destination file sheet F1 Aleris. 
+You need find where to copy the contain. Please copy 492 data from source file to BN_492 in sheet F1 Aleris. For this case I want to paste to HI3 to HI51.
+Please add text box to update current status.
